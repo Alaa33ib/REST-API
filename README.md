@@ -44,7 +44,7 @@ node server.js
 * To GET users: Open a New Request, set method to GET, enter URL http://127.0.0.1:3000/users, and click Send.
 * To POST a user: Open a New Request, set method to POST, enter URL http://127.0.0.1:3000/user, add your JSON text in the Body tab, and click Send.
 
-*JSON text: {"id": "4", "name": "Nora", "username": "Nora11", "password": "111", "phoneNumber": "333"}*
+  *JSON text: {"id": "4", "name": "Nora", "username": "Nora11", "password": "111", "phoneNumber": "333"}*
 
 #### Option 3: Terminal (PowerShell)
 * To GET users:
