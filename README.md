@@ -41,7 +41,8 @@ Set method to POST, URL to http://127.0.0.1:3000/user, choose Body -> raw -> JSO
 
 #### Option 2: VS Code (Thunder Client Extension)
 Install Thunder Client, open a New Request, set method to POST, enter the URL http://127.0.0.1:3000/user, add the JSON text below or add your own in the Body tab, and click Send.
-*JSON text:* {"id": "4", "name": "Nora", "username": "Nora11", "password": "111", "phoneNumber": "333"}
+
+*JSON text: {"id": "4", "name": "Nora", "username": "Nora11", "password": "111", "phoneNumber": "333"}*
 
 #### Option 3: Terminal (PowerShell)
 $body = '{"id": "4", "name": "Nora", "username": "Nora11", "password": "111", "phoneNumber": "333"}'
