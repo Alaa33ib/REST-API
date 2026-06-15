@@ -37,13 +37,19 @@ node server.js
 ### Testing Options
 
 #### Option 1: Postman
-Set method to POST, URL to http://127.0.0.1:3000/user, choose Body -> raw -> JSON, paste your request body, and click Send.
+* To GET users: Set method to GET, enter URL http://127.0.0.1:3000/users, and click Send.
+* To POST a user: Set method to POST, enter URL http://127.0.0.1:3000/user, choose Body -> raw -> JSON, paste your request body, and click Send.
 
 #### Option 2: VS Code (Thunder Client Extension)
-Install Thunder Client, open a New Request, set method to POST, enter the URL http://127.0.0.1:3000/user, add the JSON text below or add your own in the Body tab, and click Send.
+* To GET users: Open a New Request, set method to GET, enter URL http://127.0.0.1:3000/users, and click Send.
+* To POST a user: Open a New Request, set method to POST, enter URL http://127.0.0.1:3000/user, add your JSON text in the Body tab, and click Send.
 
 *JSON text: {"id": "4", "name": "Nora", "username": "Nora11", "password": "111", "phoneNumber": "333"}*
 
 #### Option 3: Terminal (PowerShell)
-$body = '{"id": "4", "name": "Nora", "username": "Nora11", "password": "111", "phoneNumber": "333"}'
+* To GET users:
+Invoke-WebRequest -Uri "http://127.0.0.1:3000/users" -Method GET -UseBasicParsing
+
+* To POST a user:
+$body = '{"id": "3", "name": "khalid", "username": "khalid99", "password": "456", "phoneNumber": "333"}'
 Invoke-WebRequest -Uri "http://127.0.0.1:3000/user" -Method POST -Body $body -ContentType "application/json" -UseBasicParsing
